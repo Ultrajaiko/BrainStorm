@@ -1,0 +1,32 @@
+[project]
+site_name = "BrainStorm"
+site_description = "徒然草 ― 思考をgitで管理する"
+repo_url = "https://github.com/Ultrajaiko/BrainStorm"
+edit_uri = "edit/main/docs/"
+docs_dir = "docs"
+site_dir = "site"
+
+[project.theme]
+language = "ja"
+features = [
+  "content.action.edit",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/moon"
+toggle.name = "ダークモードへ"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/sun"
+toggle.name = "ライトモードへ"
